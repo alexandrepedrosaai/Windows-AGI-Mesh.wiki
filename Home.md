@@ -1,3 +1,10 @@
+
+<img width="1023" height="767" alt="Screenshot_20261031130706" src="https://github.com/user-attachments/assets/c1a8f187-2ca8-4c3a-8ea6-8636ac064b70" />
+<img width="1023" height="767" alt="Screenshot_20261031130719" src="https://github.com/user-attachments/assets/d0444c7f-94e5-499a-9989-2a521504260c" />
+<img width="1023" height="767" alt="Screenshot_20261031130749" src="https://github.com/user-attachments/assets/85f81ffe-d8aa-48fa-91b4-4feb35999512" />
+<img width="1023" height="767" alt="Screenshot_20261031130829" src="https://github.com/user-attachments/assets/a06170dc-baa9-43e1-a685-7b6ea1932fd6" />
+<img width="1023" height="767" alt="Screenshot_20261031130847" src="https://github.com/user-attachments/assets/9d0ad46c-5e6f-45b3-8567-f526cde6a17d" />
+<img width="1023" height="767" alt="Screenshot_20261031130900" src="https://github.com/user-attachments/assets/20e6b367-5854-4b15-911f-fb64a16cda49" />
 # Welcome to the Windows-AGI-Mesh wiki
 
 **Windows-AGI-Mesh** is a technical framework to evaluate and integrate
