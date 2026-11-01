@@ -1,4 +1,7 @@
 
+https://github.com/user-attachments/assets/d37d90b8-1933-41d3-af5d-556f4edd2305
+
+
 <img width="1023" height="767" alt="Screenshot_20261031130706" src="https://github.com/user-attachments/assets/c1a8f187-2ca8-4c3a-8ea6-8636ac064b70" />
 <img width="1023" height="767" alt="Screenshot_20261031130719" src="https://github.com/user-attachments/assets/d0444c7f-94e5-499a-9989-2a521504260c" />
 <img width="1023" height="767" alt="Screenshot_20261031130749" src="https://github.com/user-attachments/assets/85f81ffe-d8aa-48fa-91b4-4feb35999512" />
@@ -135,3 +138,18 @@ The Orchestrator is the control plane of the mesh. It coordinates the replaceabl
 https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/wiki/Windows-AGI-Orchestrator full orchestrator specification
 
 [[Category:Windows AGI Mesh]]
+
+https://github.com/user-attachments/assets/900547e7-c166-40ce-8e91-62222df5abe8
+
+
+https://github.com/user-attachments/assets/224a62db-7942-45f5-a2a5-ca978d4b2d87
+
+
+https://github.com/user-attachments/assets/6be8fd96-c7b3-459a-b549-622fba8ce4ae
+
+
+https://github.com/user-attachments/assets/f4b52f2d-bd0e-404a-a7ac-6cca131a9581
+
+
+https://github.com/user-attachments/assets/d37d90b8-1933-41d3-af5d-556f4edd2305
+
