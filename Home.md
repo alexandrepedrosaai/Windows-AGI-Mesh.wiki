@@ -1,9 +1,3 @@
-# Technical Caveats and Scientific Boundaries
-
-The architectural narrative presented here intentionally blends concepts drawn from software engineering, information theory, distributed systems, quantum computing, and speculative computational philosophy.
-
-To maintain intellectual rigor, several distinctions must be made.
-
 ## 1. The SBOM Is Evidence of Technological Convergence, Not Proof of Architectural Claims
 
 The Software Bill of Materials demonstrates the presence of components from the Python scientific ecosystem, the .NET ecosystem, and the Microsoft Quantum ecosystem.
